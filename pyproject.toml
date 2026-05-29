@@ -1,0 +1,12 @@
+[project]
+name = "state-space"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.0.0",
+    "seaborn>=0.11.0",
+    "numpy>=1.20.0",
+    "scipy>=1.7.0",
+    "streamlit==1.57.0",
+    "librosa>=0.11.0",
+]
